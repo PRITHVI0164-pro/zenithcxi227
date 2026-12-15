@@ -1,0 +1,25 @@
+
+
+.error{
+      color:red;
+  }
+  .table{
+    margin-top: 50px;
+  }
+  #heading{
+  	text-align: center;
+  
+  	color:red;
+  }
+  #submit{
+  	margin-left:500px;
+  }
+  .container{
+  	margin-top: 50px;
+  }
+  
+.table th, .table td{
+	padding: 0.10rem 0.60rem !important;
+}
+
+.btn{    padding: 0.150rem 0.75rem !important;}

@@ -1,0 +1,8 @@
+dbconnect.php
+dbconnect_mysqli.php
+reports/dbc.php
+project_auth_entries.txt
+agent_reports/
+sheet2tab_temp_file_*.csv
+*.bak
+*.bak-*

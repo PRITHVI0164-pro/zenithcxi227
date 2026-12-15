@@ -1,0 +1,54 @@
+body
+{
+	background-color: #3C035A;
+}
+#container
+{
+	width: 760px;
+	text-align : left ;
+	margin-left : auto ;
+	margin-right : auto ;
+	background-color:#E4BBFD;
+	background-image: url(images/top.gif);
+	background-repeat: no-repeat;
+	background-position: top center;
+	
+}
+img#im1
+{
+	width: 760px;
+	height: 100px; 
+	 
+}
+#voice
+{
+	text-align: right;	
+	font-size: 36px; 
+	color: rgb(140, 35, 140);
+	 	
+}
+#view
+{
+	text-align: left; 
+	font-size:20px;
+	font-family:arial-narrow;
+}
+#view a
+{
+	
+  	text-decoration:none;
+   color: purple;
+	
+}
+
+#view a:hover
+{
+	text-decoration: none;
+	color:white;
+	
+}
+
+#footer
+{
+	clear: both;
+}
